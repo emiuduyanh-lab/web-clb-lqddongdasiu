@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CLB LÊ QUÝ ĐÔN - ĐỐNG ĐA</title>
+
+<style>
+
+:root{
+--primary:#a51d2d;
+--dark:#7d1522;
+--bg:#f4f4f4;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Segoe UI;
+background:var(--bg);
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 8%;
+position:sticky;
+top:0;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+color:var(--primary);
+font-size:20px;
+}
+
+.logo img{
+height:45px;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+height:70vh;
+background:
+linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),
+url("https://file2.hanoi.edu.vn/UploadFolder/config/2025/thptlequydon-dd/ban-1_682025825.jpg");
+background-size:cover;
+background-position:center;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+.title{
+text-align:center;
+font-size:2rem;
+color:var(--primary);
+margin-bottom:40px;
+}
+
+/* CLUB GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card h3{
+color:var(--primary);
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 18px;
+background:var(--primary);
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* DETAIL */
+
+.detail{
+display:none;
+background:white;
+margin-top:20px;
+padding:20px;
+border-radius:10px;
+}
+
+/* FORM */
+
+.join{
+background:white;
+padding:60px 20px;
+}
+
+.join-form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.join-form input,
+.join-form textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.join-form button{
+padding:12px;
+background:var(--primary);
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.success-message{
+display:none;
+margin-top:20px;
+padding:15px;
+background:#d4edda;
+color:#155724;
+border-radius:6px;
+text-align:center;
+}
+
+/* CONTACT */
+
+.contact{
+padding:60px;
+text-align:center;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAg53X6Dw-ytXpVQgihDyBsN1Ojct9JB2Cnw&s">
+LQĐ ĐỐNG ĐA
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Trang chủ</a></li>
+<li><a href="#join">Tuyển thành viên</a></li>
+<li><a href="#contact">Liên hệ</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home"></section>
+
+<div class="container">
+
+<h2 class="title">Các Câu Lạc Bộ Tiêu Biểu</h2>
+
+<div class="grid">
+
+<!-- MUSIC BOX -->
+
+<div class="card">
+<img src="https://scontent.fhan15-2.fna.fbcdn.net/v/t39.30808-6/550687785_1664172451490558_5656275471317006250_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeFh-Nwz-XBUMzFoCZcZbBkK-E0GxMTGfvr4TQbExMZ--gscDq5NWF00r987cHOeLuAJV_S19MolY96-SNKxYO-7&_nc_ohc=-tW5NriC234Q7kNvwFeeNSg&_nc_oc=Adk5LyQvvCkAnghh-3h6AS0ZMPK7bSSuL6WJCK3J3v5LbUeoqIS4h-hiO7-xq96pRpI&_nc_zt=23&_nc_ht=scontent.fhan15-2.fna&_nc_gid=SM4PlQg1gkG3s7wQjVC8aw&_nc_ss=8&oh=00_AfxIqW1urzFtHFj_SbqCwcuN8ldM-Z1UT2z6eyLWsPowUg&oe=69B6B64C">
+
+<div class="card-content">
+
+<h3>Music Box (MBX)</h3>
+
+<ul>
+<li>Workshop nhạc cụ</li>
+<li>Luyện thanh</li>
+<li>Show acoustic</li>
+</ul>
+
+<button class="btn" onclick="toggleDetail('mbx')">Xem chi tiết</button>
+
+<div class="detail" id="mbx">
+
+<h4>Hoạt động</h4>
+<p>CLB Music Box là nơi dành cho những học sinh yêu âm nhạc, thường xuyên tổ chức các buổi luyện thanh, tập nhạc cụ và biểu diễn acoustic.</p>
+
+<h4>Cách tham gia</h4>
+<p>Học sinh có thể tham gia bằng cách đăng ký và tham gia buổi thử giọng hoặc biểu diễn một bài nhạc cụ.</p>
+
+<h4>Sự kiện hàng năm</h4>
+<ul>
+<li>Acoustic Night</li>
+<li>Biểu diễn trong lễ hội trường</li>
+<li>Workshop học nhạc cụ</li>
+</ul>
+
+</div>
+
+</div>
+</div>
+
+<!-- SOD -->
+
+<div class="card">
+<img src="https://scontent.fhan15-1.fna.fbcdn.net/v/t39.30808-6/615478300_883856367486862_6014182496953395967_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeFR8rSVCXp2qKJgjnKAOiUsp7PqPC5awpqns-o8LlrCmpKlEBjpM0DleNbZ_kWPwQjcOtFJs8yLCos7PHuRr713&_nc_ohc=oMbUOl_Dq7AQ7kNvwGBZTQ-&_nc_oc=AdkjIM0yr3Ajy8y9NPDhj_Sb-rXod2ioDs6VhXWpxmWf0Wj1sNWoVNXrxTKzIq22pIs&_nc_zt=23&_nc_ht=scontent.fhan15-1.fna&_nc_gid=IrOa5kXBlkOkmlyd6pFVgg&_nc_ss=8&oh=00_AfzCtRJcvGZqTEOZjBtbgwD-Nq3104Y2rxazfZIZ7nK-zA&oe=69B6B17D">
+
+<div class="card-content">
+
+<h3>Scientists Of Don (SOD)</h3>
+
+<ul>
+<li>Robot</li>
+<li>Lập trình</li>
+<li>Khoa học kỹ thuật</li>
+</ul>
+
+<button class="btn" onclick="toggleDetail('sod')">Xem chi tiết</button>
+
+<div class="detail" id="sod">
+
+<h4>Hoạt động</h4>
+<p>CLB tập trung vào nghiên cứu khoa học, lập trình và chế tạo robot.</p>
+
+<h4>Cách tham gia</h4>
+<p>Thành viên sẽ được học các kiến thức cơ bản về lập trình và điện tử trước khi tham gia các dự án lớn.</p>
+
+<h4>Sự kiện hàng năm</h4>
+<ul>
+<li>Cuộc thi Robot</li>
+<li>Ngày hội STEM</li>
+<li>Triển lãm khoa học</li>
+</ul>
+
+</div>
+
+</div>
+</div>
+
+<!-- BASKETBALL -->
+
+<div class="card">
+<img src="https://scontent.fhan15-1.fna.fbcdn.net/v/t39.30808-6/545403200_1096844085890932_412916272490632176_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeEVWVpHfC3CtYehjw9cDc1pfg45sIsbLWF-DjmwixstYQLvY6fLlPX2Gsk3V2PhTHIZXbTXbgP7SPNHgnmRP_4u&_nc_ohc=QZgDqOdTFgoQ7kNvwFBTCyn&_nc_oc=AdnjElx8FdQP4M2Hb60a5IzcAIKHz64-1UclTpTZABjleFWRpN7Jng2rdjk-OyQoe30&_nc_zt=23&_nc_ht=scontent.fhan15-1.fna&_nc_gid=Q82zF70cGN43BUPJ6pxOuQ&_nc_ss=8&oh=00_AfwZ7rma71MgvJKmoadgt12M8IjjId44Y5_-rl-7Ptv0Vw&oe=69B6BD26">
+
+<div class="card-content">
+
+<h3>LQĐ Basketball</h3>
+
+<ul>
+<li>Tập luyện chiến thuật</li>
+<li>Giải đấu học sinh</li>
+<li>Tinh thần đồng đội</li>
+</ul>
+
+<button class="btn" onclick="toggleDetail('basket')">Xem chi tiết</button>
+
+<div class="detail" id="basket">
+
+<h4>Hoạt động</h4>
+<p>CLB bóng rổ giúp học sinh rèn luyện thể lực, kỹ năng phối hợp và chiến thuật thi đấu.</p>
+
+<h4>Cách chơi cơ bản</h4>
+<p>Mỗi đội có 5 người, mục tiêu là ghi điểm bằng cách đưa bóng vào rổ của đối phương.</p>
+
+<h4>Sự kiện hàng năm</h4>
+<ul>
+<li>Giải bóng rổ nội bộ</li>
+<li>Thi đấu giao hữu với trường khác</li>
+<li>Giải thể thao học sinh</li>
+</ul>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+<section class="join" id="join">
+
+<h2 class="title">Đăng ký tuyển thành viên</h2>
+
+<form class="join-form" onsubmit="submitForm(event)">
+
+<input type="text" placeholder="Họ và tên" required>
+<input type="email" placeholder="Gmail" required>
+<input type="text" placeholder="Lớp" required>
+<input type="text" placeholder="Câu lạc bộ muốn tham gia">
+<textarea placeholder="Giới thiệu bản thân"></textarea>
+
+<button type="submit">Gửi đăng ký</button>
+
+</form>
+
+<div id="successMessage" class="success-message">
+✅ Đã nhận đơn đăng ký. Vui lòng chờ kết quả sau 24h.
+</div>
+
+</section>
+
+<script>
+
+function toggleDetail(id){
+let box=document.getElementById(id);
+if(box.style.display==="block"){
+box.style.display="none";
+}else{
+box.style.display="block";
+}
+}
+
+function submitForm(e){
+e.preventDefault();
+document.getElementById("successMessage").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
+<section class="contact" id="contact">
+
+<h2 class="title">Liên hệ</h2>
+
+<p>📧 Gmail: emiuduyanh@gmail.com</p>
+<p>📞 Hotline: 0335567999</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 THPT LÊ QUÝ ĐÔN - ĐỐNG ĐA</p>
+
+</footer>
+
+<script>
+
+function toggleDetail(id){
+
+let box=document.getElementById(id);
+
+if(box.style.display==="block"){
+box.style.display="none";
+}else{
+box.style.display="block";
+}
+
+}
+
+function submitForm(e){
+
+e.preventDefault();
+
+document.getElementById("successMessage").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
